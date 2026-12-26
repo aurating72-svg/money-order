@@ -1,0 +1,93 @@
+/* 第四阶段：预算管理与资金规划（暖米白 + 深森林绿） */
+body:has(.finance-page) { background: #F6F2EA; }
+.finance-page {
+  --fin-bg: #F6F2EA;
+  --fin-card: #ffffff;
+  --fin-ink: #26362e;
+  --fin-ink-2: #46564d;
+  --fin-muted: #55635b;
+  --fin-accent: #1F5C45;
+  --fin-accent-dark: #174634;
+  --fin-accent-soft: #e8f0e9;
+  --fin-sage: #f0f4ef;
+  --fin-beige: #f5efe2;
+  --fin-line: #EAE3D5;
+  --fin-shadow: var(--shadow);
+  margin: -14px -16px 0;
+  padding: 14px 16px 18px;
+  background: var(--fin-bg);
+  color: var(--fin-ink);
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.55;
+}
+.finance-page .sub-head h1 { color: var(--fin-accent-dark); font-weight: 650; }
+.finance-page .sub-head p { color: var(--fin-muted); }
+.finance-page .back-btn { color: var(--fin-accent-dark); }
+.finance-page .card {
+  background: var(--fin-card); border-radius: 20px; box-shadow: var(--fin-shadow);
+  border: 0; margin-bottom: 14px;
+}
+.finance-page .card-head h2 { color: var(--ink); font-weight: 700; }
+.finance-page .hint { color: var(--fin-muted); }
+.finance-page .quote { color: var(--fin-ink-2); }
+.finance-page .btn { border-radius: 999px; font-weight: 600; }
+.finance-page .btn-primary { background: var(--fin-accent); color: #fff; }
+.finance-page .btn-primary:active { background: var(--fin-accent-dark); }
+.finance-page .btn-ghost { background: var(--fin-card); border-color: var(--fin-line); color: var(--fin-ink-2); }
+.finance-page .field-select,
+.finance-page .form-field input {
+  background: #fbf8f2; border-color: var(--fin-line); border-radius: 14px; color: var(--fin-ink);
+}
+.finance-page .form-field label { color: var(--fin-muted); }
+
+.fin-month-row {
+  display: flex; align-items: center; gap: 10px; margin-bottom: 12px;
+  background: var(--fin-card); border-radius: 14px; padding: 8px 12px;
+  box-shadow: 0 1px 4px rgba(60, 75, 62, .06);
+}
+.fin-month-label { font-size: 12px; color: var(--fin-muted); flex: 0 0 auto; }
+.fin-month-select { flex: 1; height: 36px; border: 0; background: transparent; padding: 4px 6px; text-align: right; font-weight: 600; }
+
+.fin-big { font-size: 28px; font-weight: 700; color: var(--fin-accent-dark); margin: 4px 0 12px; }
+.finance-page .bar { background: var(--fin-sage); height: 8px; border-radius: 999px; overflow: hidden; }
+.finance-page .bar.small { height: 6px; }
+.finance-page .bar i { display: block; height: 100%; border-radius: 999px; }
+.fin-bar { margin-bottom: 10px; }
+.fin-gentle {
+  margin: 10px 0 0; font-size: 12.5px; line-height: 1.65;
+  color: #7a6a45; background: var(--fin-beige); border-radius: 12px; padding: 9px 12px;
+}
+.fin-empty { margin: 12px 0; font-size: 13px; }
+.fin-btn { margin-top: 14px; min-height: 44px; }
+
+.fin-form { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--fin-line); }
+.fin-form .form-actions { margin-top: 2px; }
+.fin-form .form-actions .btn { flex: 1; min-height: 42px; }
+
+.fin-cat { padding: 12px 0; border-bottom: 1px solid #f3eee4; }
+.fin-cat:last-of-type { border-bottom: 0; padding-bottom: 0; }
+.fin-cat-head { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; }
+.fin-cat .dot { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 8px; display: inline-block; }
+.fin-cat-name { flex: 1; font-size: 13.5px; font-weight: 600; color: var(--fin-ink); }
+.fin-cat-val { font-size: 11.5px; color: var(--fin-muted); white-space: nowrap; }
+.fin-cat-over { margin: 6px 0 0; font-size: 11.5px; color: #a07a63; }
+.fin-edit-btn {
+  border: 1px solid var(--fin-line); background: var(--fin-card); color: var(--fin-ink-2);
+  font-family: inherit; font-size: 11.5px; border-radius: 999px; padding: 5px 12px;
+  cursor: pointer; min-height: 44px; flex: 0 0 auto;
+}
+.fin-edit-btn:active { background: var(--fin-sage); }
+.fin-del-btn { color: #a05a5a; }
+
+.fin-goal { padding: 12px 0; border-bottom: 1px solid #f3eee4; margin-bottom: 0; }
+.fin-goal:last-of-type { border-bottom: 0; padding-bottom: 4px; }
+.finance-page .goal-head { color: var(--fin-ink); }
+.finance-page .goal-head span { color: var(--fin-muted); }
+.fin-goal-done { margin: 6px 0 0; font-size: 11.5px; color: var(--fin-accent-dark); }
+.fin-goal-actions { display: flex; gap: 8px; margin-top: 10px; }
+
+.finance-page .month-trigger.fin-month-select {
+  flex: 1; height: 40px; border-radius: 999px; background: var(--surface);
+  box-shadow: var(--shadow); padding: 8px 14px;
+}
